@@ -1,6 +1,6 @@
 // Service worker Catatan TPPK: menyimpan file aplikasi agar bisa dibuka tanpa internet.
 // Naikkan angka VERSI jika Anda mengubah index.html, supaya HP memuat versi terbaru.
-var VERSI = "tppk-v1";
+var VERSI = "tppk-v2";
 var FILE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 
 self.addEventListener("install", function (e) {
