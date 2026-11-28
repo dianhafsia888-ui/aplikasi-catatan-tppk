@@ -38,3 +38,5 @@ CATATAN DATA
   - Data terpisah dari versi lain. Untuk memindahkan data lama: Backup JSON di versi lama, lalu Restore di sini.
   - Buat Backup JSON secara berkala. Menghapus data Chrome, mencopot aplikasi, atau ganti HP menghapus catatan.
   - Jika Anda mengubah index.html, naikkan angka VERSI di sw.js (misal tppk-v2) lalu upload ulang.
+
+
